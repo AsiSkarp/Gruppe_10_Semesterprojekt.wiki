@@ -15,7 +15,7 @@ Kl. ??-??
 10-02-2020
 Kl. 14.00-15.15
 *	Tilsted: 
-/ Alle undtagen Kaan.
+Alle undtagen Kaan.
 *	Forberedelse:
 Alle var forberedt.
 *	Referat:
