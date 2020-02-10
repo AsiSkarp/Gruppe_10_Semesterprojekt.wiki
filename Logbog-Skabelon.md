@@ -12,6 +12,3 @@
 
 ### • Planlæggelse til næste gang:
 * 
-
-
-***
