@@ -1,15 +1,15 @@
 # Logbog Skabelon:
 
-## • Tidspunkt:
+### • Tidspunkt:
 
 
-## • Tilstede: 
+### • Tilstede: 
 
-## • Forberedelse:
+### • Forberedelse:
 
-## • Referat:
+### • Referat:
 
-## • Planlæggelse til næste gang:
+### • Planlæggelse til næste gang:
 
 
 ***
