@@ -19,7 +19,7 @@
 * [(11) Logbog 23\04](https://github.com/AsiSkarp/Gruppe_10_Semesterprojekt/wiki/(11)-Logbog-23%5C04)
 * [(12) Logbog 24\04](https://github.com/AsiSkarp/Gruppe_10_Semesterprojekt/wiki/(13)-Logbog-24%5C04)
 * [(13) Logbog 05\05](https://github.com/AsiSkarp/Gruppe_10_Semesterprojekt/wiki/(12)-Logbog-05%5C05)
-* [(14) Logbog 08\05](https://github.com/AsiSkarp/Gruppe_10_Semesterprojekt/wiki/(14)-Logbog-07%5C05)
+* [(14) Logbog 08\05](https://github.com/AsiSkarp/Gruppe_10_Semesterprojekt/wiki/(14)-Logbog-08%5C05)
 
 **Dagsorden**
 * [1 Dagsorden 18\02](https://github.com/AsiSkarp/Gruppe_10_Semesterprojekt/wiki/1---Dagsorden---18%5C02)
